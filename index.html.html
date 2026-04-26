@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chemistry Toolbox</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 1rem;
+        }
+        .container {
+            max-width: 500px;
+            width: 100%;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 32px;
+            padding: 2rem 1.5rem;
+            box-shadow: 0 25px 45px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+        h1 {
+            color: #FFD700;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 1rem;
+            margin: 1rem 0;
+            border: none;
+            border-radius: 60px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            background: #1e1e2e;
+            color: white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+        .btn:active { transform: scale(0.98); }
+        .btn-smilescan { background: #2c3e66; border-left: 6px solid #00d4aa; }
+        .btn-corrosion { background: #2c3e66; border-left: 6px solid #ffaa44; }
+        .btn-redox { background: #2c3e66; border-left: 6px solid #ff6b6b; }
+        .btn:hover { filter: brightness(1.05); box-shadow: 0 8px 20px rgba(0,0,0,0.4); }
+        .footer {
+            margin-top: 2rem;
+            font-size: 0.75rem;
+            color: #aaa;
+        }
+        .creator {
+            margin-top: 1rem;
+            font-size: 0.7rem;
+            color: #FFD700;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>⚡ Chemistry Toolbox</h1>
+
+    <button class="btn btn-smilescan" onclick="window.open('https://metwate2002-ctrl.github.io/smilescan/', '_blank')">
+        🔬 SmileScan
+    </button>
+    <button class="btn btn-corrosion" onclick="window.open('https://metwate2002-ctrl.github.io/corroshield-predictor/', '_blank')">
+        ⚙️ Corrosion Prediction
+    </button>
+    <button class="btn btn-redox" onclick="window.open('https://metwate2002-ctrl-redox-screen-app-ls2kgj.streamlit.app/', '_blank')">
+        ⚡ Redox Screener
+    </button>
+
+    <div class="footer">
+        Tap any button to open the tool
+        <div class="creator">Created by Aryan Metwate</div>
+    </div>
+</div>
+</body>
+</html>
