@@ -81,5 +81,15 @@
         <div class="creator">Created by Aryan Metwate</div>
     </div>
 </div>
+
+<script>
+    document.querySelectorAll('.btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+            this.innerHTML = '⏳ Loading...';
+            this.disabled = true;
+        });
+    });
+</script>
+
 </body>
 </html>
